@@ -25,4 +25,4 @@ Email input → TF-IDF features → logistic regression prediction → score and
 36 fictional training examples (18 per class), six additional fictional evaluation examples. The model classified all six correctly. These deliberately simple examples are not representative of real email traffic. Scores are not calibrated probabilities of real-world compromise. Never use the prototype as the sole basis for trusting email. No remote fetching or message storage occurs.
 
 ## Future work
-Evaluate on a larger labeled public dataset, detect obfuscated links and sender spoofing, and calibrate confidence scores.
+Evaluate on a larger labeled public dataset, detect obfuscated links and sender spoofing and calibrate confidence scores.
